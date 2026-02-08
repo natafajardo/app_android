@@ -7,25 +7,28 @@
     <androidx.constraintlayout.widget.ConstraintLayout
         android:layout_width="match_parent"
         android:layout_height="wrap_content"
-        android:padding="16dp">
+        android:paddingStart="20dp"
+        android:paddingTop="60dp"
+        android:paddingEnd="20dp"
+        android:paddingBottom="32dp">
 
         <!-- ID -->
         <com.google.android.material.textfield.TextInputLayout
             android:id="@+id/tilId"
+            style="@style/Widget.Material3.TextInputLayout.OutlinedBox"
             android:layout_width="0dp"
             android:layout_height="wrap_content"
             android:hint="ID"
             app:endIconMode="clear_text"
-            style="@style/Widget.Material3.TextInputLayout.OutlinedBox"
-            app:layout_constraintTop_toTopOf="parent"
+            app:layout_constraintEnd_toEndOf="parent"
             app:layout_constraintStart_toStartOf="parent"
-            app:layout_constraintEnd_toEndOf="parent">
+            app:layout_constraintTop_toTopOf="parent">
 
             <com.google.android.material.textfield.TextInputEditText
                 android:id="@+id/etId"
                 android:layout_width="match_parent"
                 android:layout_height="wrap_content"
-                android:inputType="number"/>
+                android:inputType="number" />
 
         </com.google.android.material.textfield.TextInputLayout>
 
@@ -33,24 +36,24 @@
         <!-- NOMBRE -->
         <com.google.android.material.textfield.TextInputLayout
             android:id="@+id/tilNombre"
+            style="@style/Widget.Material3.TextInputLayout.OutlinedBox"
             android:layout_width="0dp"
             android:layout_height="wrap_content"
+            android:layout_marginTop="16dp"
             android:hint="Nombre"
-            app:startIconTint="@null"
-            app:startIconDrawable="@drawable/ic_person_24_black"
-            app:endIconMode="clear_text"
             app:counterEnabled="true"
             app:counterMaxLength="30"
-            style="@style/Widget.Material3.TextInputLayout.OutlinedBox"
-            app:layout_constraintTop_toBottomOf="@id/tilId"
-            app:layout_constraintStart_toStartOf="parent"
+            app:endIconMode="clear_text"
             app:layout_constraintEnd_toEndOf="parent"
-            android:layout_marginTop="16dp">
+            app:layout_constraintStart_toStartOf="parent"
+            app:layout_constraintTop_toBottomOf="@id/tilId"
+            app:startIconDrawable="@drawable/ic_person_24_black"
+            app:startIconTint="@null">
 
             <com.google.android.material.textfield.TextInputEditText
                 android:id="@+id/etNombre"
                 android:layout_width="match_parent"
-                android:layout_height="wrap_content"/>
+                android:layout_height="wrap_content" />
 
         </com.google.android.material.textfield.TextInputLayout>
 
@@ -58,22 +61,22 @@
         <!-- EMAIL -->
         <com.google.android.material.textfield.TextInputLayout
             android:id="@+id/tilEmail"
+            style="@style/Widget.Material3.TextInputLayout.OutlinedBox"
             android:layout_width="0dp"
             android:layout_height="wrap_content"
+            android:layout_marginTop="16dp"
             android:hint="Email"
-            app:startIconDrawable="@android:drawable/ic_dialog_email"
             app:endIconMode="clear_text"
-            style="@style/Widget.Material3.TextInputLayout.OutlinedBox"
-            app:layout_constraintTop_toBottomOf="@id/tilNombre"
-            app:layout_constraintStart_toStartOf="parent"
             app:layout_constraintEnd_toEndOf="parent"
-            android:layout_marginTop="16dp">
+            app:layout_constraintStart_toStartOf="parent"
+            app:layout_constraintTop_toBottomOf="@id/tilNombre"
+            app:startIconDrawable="@android:drawable/ic_dialog_email">
 
             <com.google.android.material.textfield.TextInputEditText
                 android:id="@+id/etEmail"
                 android:layout_width="match_parent"
                 android:layout_height="wrap_content"
-                android:inputType="textEmailAddress"/>
+                android:inputType="textEmailAddress" />
 
         </com.google.android.material.textfield.TextInputLayout>
 
@@ -83,51 +86,51 @@
             android:id="@+id/btnInsertar"
             android:layout_width="0dp"
             android:layout_height="wrap_content"
+            android:layout_marginTop="24dp"
             android:text="INS"
-            app:layout_constraintTop_toBottomOf="@id/tilEmail"
-            app:layout_constraintStart_toStartOf="parent"
             app:layout_constraintEnd_toStartOf="@id/btnActualizar"
-            android:layout_marginTop="24dp"/>
+            app:layout_constraintStart_toStartOf="parent"
+            app:layout_constraintTop_toBottomOf="@id/tilEmail" />
 
         <Button
             android:id="@+id/btnActualizar"
             android:layout_width="0dp"
             android:layout_height="wrap_content"
             android:text="ACT"
-            app:layout_constraintTop_toTopOf="@id/btnInsertar"
+            app:layout_constraintEnd_toStartOf="@id/btnBorrar"
             app:layout_constraintStart_toEndOf="@id/btnInsertar"
-            app:layout_constraintEnd_toStartOf="@id/btnBorrar"/>
+            app:layout_constraintTop_toTopOf="@id/btnInsertar" />
 
         <Button
             android:id="@+id/btnBorrar"
             android:layout_width="0dp"
             android:layout_height="wrap_content"
             android:text="DEL"
-            app:layout_constraintTop_toTopOf="@id/btnInsertar"
+            app:layout_constraintEnd_toStartOf="@id/btnConsultar"
             app:layout_constraintStart_toEndOf="@id/btnActualizar"
-            app:layout_constraintEnd_toStartOf="@id/btnConsultar"/>
+            app:layout_constraintTop_toTopOf="@id/btnInsertar" />
 
         <Button
             android:id="@+id/btnConsultar"
             android:layout_width="0dp"
             android:layout_height="wrap_content"
             android:text="CONS"
-            app:layout_constraintTop_toTopOf="@id/btnInsertar"
+            app:layout_constraintEnd_toEndOf="parent"
             app:layout_constraintStart_toEndOf="@id/btnBorrar"
-            app:layout_constraintEnd_toEndOf="parent"/>
+            app:layout_constraintTop_toTopOf="@id/btnInsertar" />
 
         <ImageButton
             android:id="@+id/btnBorrarTodos"
             android:layout_width="48dp"
             android:layout_height="48dp"
+            android:layout_marginTop="24dp"
             android:background="?attr/selectableItemBackgroundBorderless"
+            android:contentDescription="Borrar todos los usuarios"
             android:padding="8dp"
             android:src="@drawable/baseline_delete_24"
-            android:contentDescription="Borrar todos los usuarios"
-            app:layout_constraintTop_toBottomOf="@id/btnConsultar"
-            app:layout_constraintStart_toStartOf="parent"
             app:layout_constraintEnd_toEndOf="parent"
-            android:layout_marginTop="24dp"/>
+            app:layout_constraintStart_toStartOf="parent"
+            app:layout_constraintTop_toBottomOf="@id/btnConsultar" />
 
     </androidx.constraintlayout.widget.ConstraintLayout>
 

@@ -1,46 +1,57 @@
 <?xml version="1.0" encoding="utf-8"?>
 <FrameLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    xmlns:tools="http://schemas.android.com/tools"
     android:layout_width="match_parent"
-    android:layout_height="match_parent">
+    android:layout_height="match_parent"
+    tools:context=".ui.activities.ListaUsuariosActivity">
 
-    <!-- TOOLBAR CON BOTÓN VISIBLE -->
+    <!--TOOLBAR -->
     <LinearLayout
         android:layout_width="match_parent"
         android:layout_height="?attr/actionBarSize"
         android:background="?attr/colorPrimary"
+        android:elevation="4dp"
         android:orientation="horizontal"
         android:gravity="center_vertical"
-        android:paddingStart="8dp">
+        android:paddingStart="16dp"
+        android:paddingTop="8dp"
+        android:paddingEnd="16dp"
+        android:paddingBottom="8dp">
 
-        <!-- BOTÓN FLECHA VISIBLE Y CLICABLE -->
+        <!-- BOTÓN ATRÁS -->
         <ImageButton
             android:id="@+id/btnFlechaAtras"
-            android:layout_width="56dp"
-            android:layout_height="56dp"
+            android:layout_width="52dp"
+            android:layout_height="52dp"
+            android:layout_marginStart="4dp"
+            android:background="?attr/selectableItemBackgroundBorderless"
+            android:contentDescription="Volver atrás"
+            android:scaleType="centerInside"
             android:src="@drawable/ic_arrow_back_ios_new_24"
-            android:background="?android:attr/selectableItemBackground"
-            android:scaleType="center"
-            android:contentDescription="Volver"
-            />
+            app:tint="@android:color/white" />
 
         <!-- TÍTULO -->
         <TextView
             android:layout_width="0dp"
             android:layout_height="wrap_content"
             android:layout_weight="1"
+            android:gravity="center"
             android:text="Lista de usuarios"
             android:textColor="@android:color/white"
-            android:textSize="20sp"
-            android:gravity="center_vertical"
-            android:paddingStart="16dp"/>
+            android:textSize="18sp"
+            android:textStyle="bold" />
 
     </LinearLayout>
 
-    <!-- RECYCLERVIEW -->
+    <!-- RECYCLERVIEW CON SCROLL -->
     <androidx.recyclerview.widget.RecyclerView
         android:id="@+id/rvUsuarios"
         android:layout_width="match_parent"
         android:layout_height="match_parent"
-        android:layout_marginTop="?attr/actionBarSize"/>
+        android:paddingTop="?attr/actionBarSize"
+        android:clipToPadding="false"
+        android:scrollbars="vertical"
+        tools:listitem="@layout/item_usuario" />
 
 </FrameLayout>

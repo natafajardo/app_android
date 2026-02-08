@@ -1,6 +1,6 @@
 package com.example.demosqlite.ui.activities
 
-// ===== IMPORTS =====
+
 
 // Android base
 import android.content.Intent
@@ -23,14 +23,14 @@ import com.example.demosqlite.data.dao.UsuarioDAO
 import com.example.demosqlite.data.dao.UsuarioDAOImpl
 import com.example.demosqlite.data.database.UsuariosSQLiteHelper
 
-// ====================
+
 
 class MainActivity : AppCompatActivity() {
 
-    // Binding → conecta XML con Kotlin
+    // Binding conecta XML con Kotlin
     private lateinit var binding: ActivityMainBinding
 
-    // DAO → ejecuta CRUD
+    // DAO  ejecuta CRUD
     private lateinit var usuarioDAO: UsuarioDAO
 
 
@@ -67,9 +67,9 @@ class MainActivity : AppCompatActivity() {
         binding.etEmail.setText(savedInstanceState.getString("EMAIL"))
     }
 
-    // =========================
+
     // LISTENERS BOTONES
-    // =========================
+
     private fun configurarListeners() {
 
         // INSERTAR
@@ -101,9 +101,9 @@ class MainActivity : AppCompatActivity() {
     }
 
 
-    // =========================
+
     // VALIDAR NOMBRE + EMAIL
-    // =========================
+
     private fun validarCampos(): Boolean {
 
         var valido = true
@@ -111,7 +111,7 @@ class MainActivity : AppCompatActivity() {
         val nombre = binding.etNombre.text.toString().trim()
         val email = binding.etEmail.text.toString().trim()
 
-        // ---- NOMBRE VACÍO ----
+        //  NOMBRE VACÍO
         if (nombre.isEmpty()) {
             binding.tilNombre.error = "El nombre es obligatorio"
             valido = false
@@ -119,12 +119,12 @@ class MainActivity : AppCompatActivity() {
             binding.tilNombre.error = null
         }
 
-        // ---- EMAIL VACÍO ----
+        // EMAIL VACÍO
         if (email.isEmpty()) {
             binding.tilEmail.error = "El email es obligatorio"
             valido = false
         }
-        // ---- FORMATO EMAIL ----
+        //  FORMATO EMAIL
         else if (!Patterns.EMAIL_ADDRESS.matcher(email).matches()) {
             binding.tilEmail.error = "Formato de email inválido"
             valido = false
@@ -136,9 +136,9 @@ class MainActivity : AppCompatActivity() {
     }
 
 
-    // =========================
+
     // INSERTAR
-    // =========================
+
     private fun insertarUsuario() {
 
         // Validar campos
@@ -162,9 +162,9 @@ class MainActivity : AppCompatActivity() {
     }
 
 
-    // =========================
+
     // ACTUALIZAR
-    // =========================
+
     private fun actualizarUsuario() {
 
         val idTexto = binding.etId.text.toString().trim()
@@ -199,9 +199,9 @@ class MainActivity : AppCompatActivity() {
     }
 
 
-    // =========================
+
     // BORRAR
-    // =========================
+
     private fun borrarUsuario() {
 
         val idTexto = binding.etId.text.toString().trim()
@@ -225,9 +225,9 @@ class MainActivity : AppCompatActivity() {
     }
 
 
-    // =========================
+
     // CONSULTAR
-    // =========================
+
     private fun consultarUsuario() {
 
         val idTexto = binding.etId.text.toString().trim()
@@ -244,9 +244,9 @@ class MainActivity : AppCompatActivity() {
 
 
 
-    // =========================
+
     // LIMPIAR CAMPOS
-    // =========================
+
     private fun limpiarCampos() {
 
         binding.etId.setText("")
@@ -255,9 +255,9 @@ class MainActivity : AppCompatActivity() {
     }
 
 
-    // =========================
+
     // MENSAJES
-    // =========================
+
     private fun mostrarMensaje(mensaje: String) {
 
         Snackbar.make(binding.root, mensaje, Snackbar.LENGTH_LONG).show()

@@ -7,18 +7,18 @@ import androidx.recyclerview.widget.RecyclerView
 import com.example.demosqlite.data.model.Usuario
 import com.example.demosqlite.databinding.ItemUsuarioBinding
 
-// Adapter conecta datos → RecyclerView
+// Adapter conecta datos  RecyclerView
 class UsuariosAdapter(
     private var lista: List<Usuario> = emptyList()
 ) : RecyclerView.Adapter<UsuariosAdapter.ViewHolder>() {
 
 
-    // ===== VIEWHOLDER =====
+    //  VIEWHOLDER
     inner class ViewHolder(val binding: ItemUsuarioBinding)
         : RecyclerView.ViewHolder(binding.root)
 
 
-    // ===== CREAR ITEM =====
+    // CREAR ITEM
     override fun onCreateViewHolder(parent: ViewGroup, viewType: Int): ViewHolder {
 
         val binding = ItemUsuarioBinding.inflate(
@@ -31,7 +31,7 @@ class UsuariosAdapter(
     }
 
 
-    // ===== PINTAR DATOS =====
+    //  PINTAR DATOS
     override fun onBindViewHolder(holder: ViewHolder, position: Int) {
 
         val usuario = lista[position]
@@ -45,7 +45,7 @@ class UsuariosAdapter(
     override fun getItemCount(): Int = lista.size
 
 
-    // ===== ACTUALIZAR LISTA =====
+    //  ACTUALIZAR LISTA
     fun actualizarLista(nuevaLista: List<Usuario>) {
         lista = nuevaLista
         notifyDataSetChanged()
