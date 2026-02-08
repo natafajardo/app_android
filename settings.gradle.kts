@@ -22,3 +22,4 @@ dependencyResolutionManagement {
 rootProject.name = "EXAMEN2"
 include(":app")
 include(":demo_sqlite")
+include(":demosqlite_recycled_m")

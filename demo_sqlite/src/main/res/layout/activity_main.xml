@@ -14,18 +14,19 @@
             android:id="@+id/textView3"
             android:layout_width="wrap_content"
             android:layout_height="wrap_content"
-            android:layout_marginTop="60dp"
             android:text="Id:"
-            app:layout_constraintStart_toStartOf="parent"
-            app:layout_constraintTop_toTopOf="parent" />
+            tools:layout_editor_absoluteX="23dp"
+            tools:layout_editor_absoluteY="58dp" />
 
         <EditText
             android:id="@+id/etId"
             android:layout_width="wrap_content"
             android:layout_height="48dp"
-            android:layout_marginTop="48dp"
+            android:layout_marginTop="28dp"
             android:ems="10"
             android:inputType="number"
+            app:layout_constraintEnd_toEndOf="parent"
+            app:layout_constraintHorizontal_bias="0.437"
             app:layout_constraintStart_toStartOf="parent"
             app:layout_constraintTop_toTopOf="parent" />
 
@@ -33,80 +34,71 @@
             android:id="@+id/textView"
             android:layout_width="wrap_content"
             android:layout_height="wrap_content"
-            android:layout_marginTop="48dp"
             android:text="Nombre:"
-            app:layout_constraintStart_toStartOf="parent"
-            app:layout_constraintTop_toBottomOf="@+id/textView3" />
+            tools:layout_editor_absoluteY="128dp" />
 
         <EditText
             android:id="@+id/etUsername"
             android:layout_width="wrap_content"
             android:layout_height="48dp"
-            android:layout_marginTop="16dp"
             android:ems="10"
             android:inputType="textPersonName"
-            app:layout_constraintStart_toEndOf="@+id/textView"
-            app:layout_constraintTop_toBottomOf="@+id/etId" />
+            tools:layout_editor_absoluteX="54dp"
+            tools:layout_editor_absoluteY="112dp" />
 
         <TextView
             android:id="@+id/textView2"
             android:layout_width="wrap_content"
             android:layout_height="wrap_content"
-            android:layout_marginTop="40dp"
             android:text="Email:"
-            app:layout_constraintStart_toStartOf="parent"
-            app:layout_constraintTop_toBottomOf="@+id/textView" />
+            tools:layout_editor_absoluteY="187dp" />
 
         <EditText
             android:id="@+id/etEmail"
             android:layout_width="wrap_content"
             android:layout_height="48dp"
-            android:layout_marginTop="12dp"
             android:ems="10"
             android:inputType="textEmailAddress"
-            app:layout_constraintTop_toBottomOf="@+id/etUsername" />
+            tools:layout_editor_absoluteX="54dp"
+            tools:layout_editor_absoluteY="179dp" />
 
         <Button
             android:id="@+id/btnInsertar"
             android:layout_width="wrap_content"
             android:layout_height="wrap_content"
-            android:layout_marginTop="28dp"
             android:text="INS"
-            app:layout_constraintTop_toBottomOf="@+id/etEmail" />
+            tools:layout_editor_absoluteY="248dp" />
 
         <Button
             android:id="@+id/btnActualizar"
             android:layout_width="wrap_content"
             android:layout_height="wrap_content"
             android:text="ACT"
-            app:layout_constraintStart_toEndOf="@+id/btnInsertar"
-            app:layout_constraintTop_toTopOf="@+id/btnInsertar" />
+            tools:layout_editor_absoluteX="88dp"
+            tools:layout_editor_absoluteY="248dp" />
 
         <Button
             android:id="@+id/btnEliminar"
             android:layout_width="wrap_content"
             android:layout_height="wrap_content"
             android:text="DEL"
-            app:layout_constraintStart_toEndOf="@+id/btnActualizar"
-            app:layout_constraintTop_toTopOf="@+id/btnActualizar" />
+            tools:layout_editor_absoluteX="176dp"
+            tools:layout_editor_absoluteY="248dp" />
 
         <Button
             android:id="@+id/btnConsultar"
             android:layout_width="wrap_content"
             android:layout_height="wrap_content"
             android:text="CONS"
-            app:layout_constraintStart_toEndOf="@+id/btnEliminar"
-            app:layout_constraintTop_toTopOf="@+id/btnEliminar" />
+            tools:layout_editor_absoluteX="264dp"
+            tools:layout_editor_absoluteY="248dp" />
 
         <TextView
             android:id="@+id/tvContenidoTabla"
-            android:layout_width="0dp"
+            android:layout_width="411dp"
             android:layout_height="wrap_content"
-            android:layout_marginTop="24dp"
             android:text="Tabla vacía"
-            app:layout_constraintTop_toBottomOf="@+id/btnEliminar"
-            app:layout_constraintStart_toStartOf="parent"
-            app:layout_constraintEnd_toEndOf="parent" />
+            tools:layout_editor_absoluteY="320dp" />
 
     </androidx.constraintlayout.widget.ConstraintLayout>
 </ScrollView>
